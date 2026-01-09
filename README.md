@@ -161,12 +161,12 @@
 
 ```
 ┌─────────────────────────────────────────────────┐
-│ 1. Privacidade    [ON/OFF]  Privacy tweaks      │
-│ 2. Anúncios       [ON/OFF]  Remove ads          │
+│ 1. Privacy        [ON/OFF]  Privacy tweaks      │
+│ 2. Ads            [ON/OFF]  Remove ads          │
 │ 3. Visual         [ON/OFF]  Optimize effects    │
-│ 4. Energia        [ON/OFF]  Performance mode    │
+│ 4. Power          [ON/OFF]  Performance mode    │
 │ 5. Debloat        [ON/OFF]  Remove bloatware    │
-│ 6. Limpeza        [ON/OFF]  Clean temp files    │
+│ 6. Cleanup        [ON/OFF]  Clean temp files    │
 └─────────────────────────────────────────────────┘
 ```
 
@@ -174,24 +174,24 @@
 
 ```batch
 # Enable only privacy and cleanup
-1. Privacidade: ON
-2. Anúncios: OFF
+1. Privacy: ON
+2. Ads: OFF
 3. Visual: OFF
-4. Energia: OFF
+4. Power: OFF
 5. Debloat: OFF
-6. Limpeza: ON
+6. Cleanup: ON
 ```
 
 ### ⚡ Performance Mode (Maximum Optimization)
 
 ```batch
 # Enable all features
-1. Privacidade: ON
-2. Anúncios: ON
+1. Privacy: ON
+2. Ads: ON
 3. Visual: ON
-4. Energia: ON
+4. Power: ON
 5. Debloat: ON
-6. Limpeza: ON
+6. Cleanup: ON
 ```
 
 ---
@@ -200,12 +200,12 @@
 
 | Feature | Description | Impact | Reversible |
 |---------|-------------|--------|------------|
-| **🔒 Privacidade** | Disables telemetry and tracking | Low | ✅ Yes |
-| **📢 Anúncios** | Removes ads from Start/Lock screen | Low | ✅ Yes |
+| **🔒 Privacy** | Disables telemetry and tracking | Low | ✅ Yes |
+| **📢 Ads** | Removes ads from Start/Lock screen | Low | ✅ Yes |
 | **🎨 Visual** | Optimizes animations and effects | Medium | ✅ Yes |
-| **⚡ Energia** | Enables high-performance power plan | Low | ✅ Yes |
+| **⚡ Power** | Enables high-performance power plan | Low | ✅ Yes |
 | **🗑️ Debloat** | Removes non-essential apps | Medium | ⚠️ Partial |
-| **🧹 Limpeza** | Clears temporary files | Low | ❌ No* |
+| **🧹 Cleanup** | Clears temporary files | Low | ❌ No* |
 
 > *Cleanup removes temporary files permanently, but this is safe and intended behavior.
 
@@ -232,31 +232,31 @@ Backups: C:\ProgramData\WinOPT\backup
 Log: C:\ProgramData\WinOPT\winopt.log
 ---------------------------------------------------------------
 
-1. Privacidade [ON ]
-2. Anuncios    [ON ]
-3. Visual      [ON ]
-4. Energia     [ON ]
-5. Debloat     [OFF]
-6. Limpeza     [ON ]
+1. Privacy    [ON ]
+2. Ads        [ON ]
+3. Visual     [ON ]
+4. Power      [ON ]
+5. Debloat    [OFF]
+6. Cleanup    [ON ]
 
-[A] Aplicar   [P] Visualizar   [E] Sair
+[A] Apply   [P] Preview   [E] Exit
 
-Selecione:
+Select:
 ```
 
 ### ✅ Application Success
 
 ```
-Aplicando ajustes...
+Applying tweaks...
 
-[OK] Privacidade
-[OK] Anuncios
+[OK] Privacy
+[OK] Ads
 [OK] Visual
-[OK] Energia
-Executando Limpeza segura...
-[OK] Limpeza
+[OK] Power
+Running safe cleanup...
+[OK] Cleanup
 
-TODOS OS AJUSTES APLICADOS COM SUCESSO
+ALL TWEAKS APPLIED SUCCESSFULLY
 
 Press any key to continue...
 ```
@@ -414,14 +414,14 @@ If you need to restore previous settings:
 Contributions are welcome! Here's how you can help:
 
 ### 🐛 Bug Reports
-Found a bug? [Open an issue](https://github.com/caosdev/winopt/issues) with:
+Found a bug? [Open an issue](https://github.com/henriqqw/winopt-enterprise/issues) with:
 - Windows version and build number
 - Steps to reproduce the issue
 - Expected vs actual behavior
 - Log file contents (if available)
 
 ### ✨ Feature Requests
-Have an idea? [Submit a feature request](https://github.com/caosdev/winopt/issues) with:
+Have an idea? [Submit a feature request](https://github.com/henriqqw/winopt-enterprise/issues) with:
 - Clear description of the feature
 - Use case and benefits
 - Potential implementation approach
@@ -557,9 +557,9 @@ SOFTWARE.
 
 ### **caosdev**
 
-[![GitHub](https://img.shields.io/badge/GitHub-caosdev-181717?style=for-the-badge&logo=github)](https://github.com/henriqqw)
-[![Twitter](https://img.shields.io/badge/Twitter-@caosdev-1DA1F2?style=for-the-badge&logo=twitter)](https://twitter.com/chaosphory)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-caosdev-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/henrique-lanzoni-ab0828371/)
+[![GitHub](https://img.shields.io/badge/GitHub-henriqqw-181717?style=for-the-badge&logo=github)](https://github.com/henriqqw)
+[![Twitter](https://img.shields.io/badge/Twitter-@chaosphory-1DA1F2?style=for-the-badge&logo=twitter)](https://twitter.com/chaosphory)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Henrique_Lanzoni-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/henrique-lanzoni-ab0828371/)
 
 *"Organized chaos, optimized systems"* ☕
 
@@ -569,7 +569,7 @@ SOFTWARE.
 
 ## 🌟 Stargazers
 
-[![Stargazers repo roster for @caosdev/winopt](https://reporoster.com/stars/henriqqw/winopt-enterprise)](https://github.com/henriqqw/winopt-enterprise/stargazers)
+[![Stargazers repo roster for @henriqqw/winopt-enterprise](https://reporoster.com/stars/henriqqw/winopt-enterprise)](https://github.com/henriqqw/winopt-enterprise/stargazers)
 
 ---
 
@@ -589,6 +589,6 @@ SOFTWARE.
 
 ---
 
-Made with ☕ and 💙 by [caosdev](https://github.com/caosdev)
+Made with ☕ and 💙 by [caosdev](https://github.com/henriqqw)
 
 </div>
