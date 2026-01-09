@@ -216,14 +216,14 @@
 ### 🚀 WinOPT in Action
 
 ```
- █████
-░░███
- ██████  ██████  ██████  █████ ███████  ██████  █████ █████
-███░░███░░░░░███ ███░░███ ███░░ ███░░███ ███░░███░░███ ░░███
-░███ ░░░  ███████ ░███ ░███░░█████ ░███ ░███ ░███████ ░███ ░███
-░███  ███ ███░░███ ░███ ░███ ░░░░███░███ ░███ ░███░░░  ░░███ ███
-░░██████ ░░████████░░██████ ██████ ░░████████░░██████  ░░█████
- ░░░░░░   ░░░░░░░░  ░░░░░░  ░░░░░░   ░░░░░░░░  ░░░░░░    ░░░░░
+                                         █████                     
+                                        ░░███                      
+  ██████   ██████    ██████   █████   ███████   ██████  █████ █████
+ ███░░███ ░░░░░███  ███░░███ ███░░   ███░░███  ███░░███░░███ ░░███ 
+░███ ░░░   ███████ ░███ ░███░░█████ ░███ ░███ ░███████  ░███  ░███ 
+░███  ███ ███░░███ ░███ ░███ ░░░░███░███ ░███ ░███░░░   ░░███ ███  
+░░██████ ░░████████░░██████  ██████ ░░████████░░██████   ░░█████   
+░░░░░░   ░░░░░░░░  ░░░░░░  ░░░░░░   ░░░░░░░░  ░░░░░░     ░░░░░  
 
 WinOPT - developed by caosdev
 Corporate Safe Windows Optimizer
@@ -557,9 +557,9 @@ SOFTWARE.
 
 ### **caosdev**
 
-[![GitHub](https://img.shields.io/badge/GitHub-caosdev-181717?style=for-the-badge&logo=github)](https://github.com/caosdev)
-[![Twitter](https://img.shields.io/badge/Twitter-@caosdev-1DA1F2?style=for-the-badge&logo=twitter)](https://twitter.com/caosdev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-caosdev-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/caosdev)
+[![GitHub](https://img.shields.io/badge/GitHub-caosdev-181717?style=for-the-badge&logo=github)](https://github.com/henriqqw)
+[![Twitter](https://img.shields.io/badge/Twitter-@caosdev-1DA1F2?style=for-the-badge&logo=twitter)](https://twitter.com/chaosphory)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-caosdev-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/henrique-lanzoni-ab0828371/)
 
 *"Organized chaos, optimized systems"* ☕
 
@@ -569,7 +569,7 @@ SOFTWARE.
 
 ## 🌟 Stargazers
 
-[![Stargazers repo roster for @caosdev/winopt](https://reporoster.com/stars/caosdev/winopt)](https://github.com/caosdev/winopt/stargazers)
+[![Stargazers repo roster for @caosdev/winopt](https://reporoster.com/stars/henriqqw/winopt-enterprise)](https://github.com/henriqqw/winopt-enterprise/stargazers)
 
 ---
 
